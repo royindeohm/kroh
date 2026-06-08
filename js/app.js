@@ -170,6 +170,35 @@
   }
 
   /* ===================================================================
+   * 6. SERVICES TAB SWITCHER
+   * =================================================================== */
+
+  function initServiceTabs() {
+    var tabBtns = document.querySelectorAll('.services__tab-btn');
+    var panels = document.querySelectorAll('.services__tab-panel');
+    if (!tabBtns.length) return;
+
+    tabBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var targetTab = btn.getAttribute('data-tab');
+
+        // Toggle active button class
+        tabBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+
+        // Toggle active panel class
+        panels.forEach(function (panel) {
+          if (panel.id === 'services-' + targetTab) {
+            panel.classList.add('active');
+          } else {
+            panel.classList.remove('active');
+          }
+        });
+      });
+    });
+  }
+
+  /* ===================================================================
    * MAIN INIT
    * =================================================================== */
 
@@ -218,6 +247,9 @@
 
     // 11. Resize handler
     initResizeHandler();
+
+    // 12. Service Tabs
+    initServiceTabs();
   });
 
 })();

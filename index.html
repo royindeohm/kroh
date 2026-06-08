@@ -132,67 +132,152 @@
   </section>
 
   <!-- ==========================================
-       5. PILLARS / RITUALS SECTION (Coutured Rituals)
+       5. SERVICES & RITUALS SECTION (Tabbed System)
        ========================================== -->
   <section class="services section-spacing" id="rituals">
     <div class="container">
       <div class="section-header align-center" style="margin-bottom: var(--space-2xl);" data-reveal="up">
         <span class="section-subtitle">THE SYSTEM</span>
-        <h2 class="section-title text-display">Coutured Rituals</h2>
-        <p class="section-description" style="color: var(--gray);">ARTISANAL TOOLS AND METHODS</p>
+        <h2 class="section-title text-display">Coutured Menu</h2>
+        <p class="section-description" style="color: var(--gray);">ARTISANAL METHODS & CURATED TARIFFS</p>
       </div>
 
-      <div class="services__grid" data-reveal="up" data-reveal-delay="200">
+      <!-- Services Category Tab List -->
+      <div class="services__tabs" data-reveal="up" data-reveal-delay="100">
+        <button class="services__tab-btn active" data-tab="hair">HAIR ARTISTRY</button>
+        <button class="services__tab-btn" data-tab="skin">CLINICAL SKINCARE</button>
+        <button class="services__tab-btn" data-tab="nails">NAIL STUDIO</button>
+        <button class="services__tab-btn" data-tab="bridal">BRIDAL COUTURE</button>
+      </div>
+
+      <div class="services__content" data-reveal="up" data-reveal-delay="200">
         
-        <!-- Pillar 1 -->
-        <div class="ritual-card">
-          <div class="ritual-card__num">01 / RITUAL</div>
-          <div>
-            <h3 class="ritual-card__title">Artisanal Tools</h3>
-            <p class="ritual-card__desc">Bespoke implements chosen for precision and tactile response. An extension of the artist's hand.</p>
-          </div>
+        <!-- Panel 1: Hair Artistry -->
+        <div class="services__tab-panel active" id="services-hair">
+          <ul class="services__list">
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Bespoke Haircut & Blowdry</span>
+                <span class="services__price">₹1,800</span>
+              </div>
+              <p class="services__desc">Precise architectural haircut customized to your natural hair fall and face structure.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Global Premium Balayage</span>
+                <span class="services__price">₹8,500+</span>
+              </div>
+              <p class="services__desc">Hand-painted French balayage blending seamlessly with your base tone.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Olaplex Deep Restructuring</span>
+                <span class="services__price">₹3,500</span>
+              </div>
+              <p class="services__desc">Molecular treatment repairing broken disulphide bonds within the cortex.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Cysteine Smoothening</span>
+                <span class="services__price">₹7,000+</span>
+              </div>
+              <p class="services__desc">Zero-formaldehyde smoothing system infusing rich proteins for natural shine.</p>
+            </li>
+          </ul>
         </div>
 
-        <!-- Pillar 2 -->
-        <div class="ritual-card">
-          <div class="ritual-card__num">02 / RITUAL</div>
-          <div>
-            <h3 class="ritual-card__title">Refined Presence</h3>
-            <p class="ritual-card__desc">Cultivating an aura of calm elegance. Sculpting hair and skin styles that harmonize with personal geography.</p>
-          </div>
+        <!-- Panel 2: Clinical Skincare -->
+        <div class="services__tab-panel" id="services-skin">
+          <ul class="services__list">
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Advanced HydraFacial MD</span>
+                <span class="services__price">₹6,500</span>
+              </div>
+              <p class="services__desc">Multi-step vacuum exfoliation, blackhead extraction, and botanical serum infusion.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Custom Illuminating Peels</span>
+                <span class="services__price">₹4,500</span>
+              </div>
+              <p class="services__desc">Dermatologist-grade peeling systems targeting hyperpigmentation and fine lines.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Collagen Boosting Therapy</span>
+                <span class="services__price">₹5,000</span>
+              </div>
+              <p class="services__desc">Micro-needling and high-performance peptides to stimulate natural elastin synthesis.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Oxygen Glow Ritual</span>
+                <span class="services__price">₹4,000</span>
+              </div>
+              <p class="services__desc">Hyperbaric oxygen spray infusing hyaluronic acid directly into epidermal layers.</p>
+            </li>
+          </ul>
         </div>
 
-        <!-- Pillar 3 -->
-        <div class="ritual-card">
-          <div class="ritual-card__num">03 / RITUAL</div>
-          <div>
-            <h3 class="ritual-card__title">Transformative Luxury</h3>
-            <p class="ritual-card__desc">Sensory therapies using ultra-pure botanicals and custom mineral complexes designed to restore cell vitality.</p>
-          </div>
+        <!-- Panel 3: Nail Studio -->
+        <div class="services__tab-panel" id="services-nails">
+          <ul class="services__list">
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Luxury Gel Extensions</span>
+                <span class="services__price">₹3,500</span>
+              </div>
+              <p class="services__desc">Premium lightweight sculpted gel extensions matching natural nail curves.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Chrome & Ombre Nail Art</span>
+                <span class="services__price">₹1,500+</span>
+              </div>
+              <p class="services__desc">Highly detailed metallic chrome finishes and smooth color transitions.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Spa Manicure & Pedicure</span>
+                <span class="services__price">₹2,800</span>
+              </div>
+              <p class="services__desc">Exfoliative mineral scrub, essential oil massage, and cuticle conditioning.</p>
+            </li>
+          </ul>
         </div>
 
-        <!-- Pillar 4 -->
-        <div class="ritual-card">
-          <div class="ritual-card__num">04 / RITUAL</div>
-          <div>
-            <h3 class="ritual-card__title">Bespoke Mimicry</h3>
-            <p class="ritual-card__desc">Bridal makeovers and aesthetics that echo natural anatomy, reflecting light with delicate sophistication.</p>
-          </div>
-        </div>
-
-        <!-- Pillar 5 -->
-        <div class="ritual-card">
-          <div class="ritual-card__num">05 / RITUAL</div>
-          <div>
-            <h3 class="ritual-card__title">Unrivalled Systems</h3>
-            <p class="ritual-card__desc">Rigorous sanitisation, isolated styling slots, and absolute privacy. A sanctuary governed by perfect silence.</p>
-          </div>
+        <!-- Panel 4: Bridal Couture -->
+        <div class="services__tab-panel" id="services-bridal">
+          <ul class="services__list">
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Couture HD Bridal Makeup</span>
+                <span class="services__price">₹25,000</span>
+              </div>
+              <p class="services__desc">Flawless, photo-friendly high definition contouring and luxury lash application.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Airbrush Bridal Glamour</span>
+                <span class="services__price">₹32,000</span>
+              </div>
+              <p class="services__desc">Ultra-fine airbrush application ensuring 24-hour transfer-resistant glow.</p>
+            </li>
+            <li class="services__item">
+              <div class="services__item-header">
+                <span class="services__name">Editorial Party Makeup</span>
+                <span class="services__price">₹8,000</span>
+              </div>
+              <p class="services__desc">Minimalist, premium party makeovers using global beauty brands.</p>
+            </li>
+          </ul>
         </div>
 
       </div>
 
       <div style="text-align: center; margin-top: var(--space-2xl);" data-reveal="up">
-        <a href="#booking" class="btn btn--outline">READ THE DIRECTIVE</a>
+        <a href="#booking" class="btn btn--outline">BOOK APPOINTMENT DIRECTIVE</a>
       </div>
     </div>
   </section>
@@ -219,21 +304,21 @@
       <div class="gallery__grid" id="gallery-grid" data-reveal="up" data-reveal-delay="200">
         
         <div class="gallery__item" data-category="hair">
-          <img data-src="assets/images/hair_care_1780768942983.png" class="minimal-fine-art-img" alt="Precision Hair Design" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+          <img src="assets/images/hair_care_1780768942983.png" class="minimal-fine-art-img" alt="Precision Hair Design">
           <div class="gallery__item-overlay">
             <span class="gallery__item-category" style="letter-spacing: var(--tracking-wider);">HAIR</span>
           </div>
         </div>
 
         <div class="gallery__item" data-category="bridal">
-          <img data-src="assets/images/bridal_beauty_1780768782978.png" class="minimal-fine-art-img" alt="Editorial Bridal Couture" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+          <img src="assets/images/bridal_beauty_1780768782978.png" class="minimal-fine-art-img" alt="Editorial Bridal Couture">
           <div class="gallery__item-overlay">
             <span class="gallery__item-category" style="letter-spacing: var(--tracking-wider);">BRIDAL</span>
           </div>
         </div>
 
         <div class="gallery__item" data-category="skin">
-          <img data-src="assets/images/skin_care_1780768963849.png" class="minimal-fine-art-img" alt="Illuminating Skincare Treatment" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+          <img src="assets/images/skin_care_1780768963849.png" class="minimal-fine-art-img" alt="Illuminating Skincare Treatment">
           <div class="gallery__item-overlay">
             <span class="gallery__item-category" style="letter-spacing: var(--tracking-wider);">SKIN</span>
           </div>
@@ -253,7 +338,7 @@
         <h2 class="section-title text-display">Ritual Tariffs</h2>
       </div>
 
-      <div class="pricing__grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl);" data-reveal="up" data-reveal-delay="200">
+      <div class="pricing__grid" data-reveal="up" data-reveal-delay="200">
         
         <!-- Hair Menu -->
         <div class="pricing-card" style="border: 1px solid rgba(255,255,255,0.03); padding: var(--space-lg); background: var(--darker);">
