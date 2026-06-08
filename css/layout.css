@@ -1,0 +1,238 @@
+/* ============================================================
+   KROH — Layout System
+   Container, Grid, Responsive Utilities
+   ============================================================ */
+
+/* === Container === */
+.container {
+  width: 100%;
+  max-width: var(--container-2xl);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}
+
+.container--sm { max-width: var(--container-sm); }
+.container--md { max-width: var(--container-md); }
+.container--lg { max-width: var(--container-lg); }
+.container--xl { max-width: var(--container-xl); }
+.container--full { max-width: 100%; }
+
+/* === Section === */
+.section {
+  padding-block: var(--space-section);
+  position: relative;
+  overflow: hidden;
+}
+
+.section--dark {
+  background-color: var(--dark);
+  color: var(--text-on-dark);
+}
+
+.section--dark h2,
+.section--dark h3,
+.section--dark h4 {
+  color: var(--ivory);
+}
+
+.section--dark p {
+  color: var(--text-on-dark);
+}
+
+.section--cream {
+  background-color: var(--cream);
+}
+
+.section--warm {
+  background-color: var(--warm-white);
+}
+
+.section--gradient {
+  background: linear-gradient(
+    165deg,
+    var(--dark) 0%,
+    var(--medium) 50%,
+    var(--dark) 100%
+  );
+  color: var(--text-on-dark);
+}
+
+.section--gradient h2,
+.section--gradient h3,
+.section--gradient h4 {
+  color: var(--ivory);
+}
+
+.section--gradient p {
+  color: var(--text-on-dark);
+}
+
+/* === Flexbox Utilities === */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-end { align-items: flex-end; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.justify-end { justify-content: flex-end; }
+.gap-xs { gap: var(--space-xs); }
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
+.gap-xl { gap: var(--space-xl); }
+.gap-2xl { gap: var(--space-2xl); }
+
+/* === Grid System === */
+.grid {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-auto-fit {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.grid-auto-fill {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+/* === Split Layout (50/50) === */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+.split--reverse {
+  direction: rtl;
+}
+
+.split--reverse > * {
+  direction: ltr;
+}
+
+.split__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.split__image {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+}
+
+.split__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-slower) var(--ease-luxury);
+}
+
+.split__image:hover img {
+  transform: scale(1.03);
+}
+
+/* Gold accent frame on images */
+.split__image::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+}
+
+/* === Masonry-style Grid === */
+.masonry {
+  columns: 3;
+  column-gap: var(--space-md);
+}
+
+.masonry > * {
+  break-inside: avoid;
+  margin-bottom: var(--space-md);
+}
+
+/* === Responsive === */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .split {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+
+  .split--reverse {
+    direction: ltr;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .masonry {
+    columns: 2;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .masonry {
+    columns: 1;
+  }
+
+  .grid-auto-fit,
+  .grid-auto-fill {
+    grid-template-columns: 1fr;
+  }
+
+  html {
+    scroll-padding-top: var(--nav-height-mobile);
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .section {
+    padding-block: var(--space-2xl);
+  }
+}
+
+/* === Overflow Utilities === */
+.overflow-hidden { overflow: hidden; }
+.overflow-visible { overflow: visible; }
+
+/* === Position Utilities === */
+.relative { position: relative; }
+.absolute { position: absolute; }
+
+/* === Width Utilities === */
+.w-full { width: 100%; }
+.mx-auto { margin-inline: auto; }

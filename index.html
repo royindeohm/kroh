@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KROH — Minimalist Luxury Salon & Ritual Studio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="KROH. Where stillness meets its echo. A quiet sanctuary of coutured rituals, artisanal tools, and refined presence.">
+  <meta name="keywords" content="luxury salon, minimal beauty studio, premium hair styling, clinical skincare, KROH">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="KROH — Minimalist Luxury Salon">
+  <meta property="og:description" content="Where stillness meets its echo. A quiet sanctuary of coutured rituals.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/salon_interior_1780768766666.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="loading">
+
+  <!-- ==========================================
+       1. LOADING SCREEN (Sleek minimalist intro)
+       ========================================== -->
+  <div id="loader" class="loader">
+    <div class="loader__content">
+      <h1 class="loader__logo" style="letter-spacing: 0.5em; font-weight: 300;">KROH</h1>
+      <div class="loader__line"></div>
+      <p class="loader__tagline" style="text-transform: uppercase; font-size: 10px; letter-spacing: 0.3em; margin-top: 10px; color: var(--gold-light);">Where stillness meets its echo</p>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       2. NAVIGATION BAR (Clean and floating)
+       ========================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__container container">
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <a class="navbar__logo" href="#hero">K R O H</a>
+      
+      <div class="navbar__menu" id="nav-menu">
+        <a class="navbar__link navbar__link--active" href="#hero">Home</a>
+        <a class="navbar__link" href="#about">Philosophy</a>
+        <a class="navbar__link" href="#rituals">Rituals</a>
+        <a class="navbar__link" href="#gallery">Lookbook</a>
+        <a class="navbar__link" href="#pricing">Tariffs</a>
+        <a class="navbar__link" href="#contact">Contact</a>
+        <a class="navbar__link navbar__link--cta" href="#booking">Book Concierge</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       3. HERO SECTION (Cinematic and Tall)
+       ========================================== -->
+  <section class="hero" id="hero">
+    <canvas id="particles-canvas" class="hero__canvas"></canvas>
+    
+    <!-- Darkened Bokeh Background Layer -->
+    <div class="hero__bg-wrap">
+      <!-- We use the salon interior image with heavy filters to create the golden lights bokeh shown in the reference -->
+      <img src="assets/images/salon_interior_1780768766666.png" class="hero__bg-img" alt="Atmospheric Golden Droplets Background">
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content container">
+      <h1 class="hero__title text-reveal" style="letter-spacing: 0.25em; font-weight: 300;">
+        KROH
+      </h1>
+      
+      <p class="hero__description" data-reveal="fade" data-reveal-delay="400">
+        B E Y O N D   T H E   D U S T
+      </p>
+
+      <div class="hero__actions" data-reveal="up" data-reveal-delay="650">
+        <a class="btn btn--primary" href="#booking">Book Experience</a>
+      </div>
+    </div>
+
+    <!-- Fine scroll indicator -->
+    <div class="scroll-indicator">
+      <span class="scroll-indicator__text">DISCOVER</span>
+      <span class="scroll-indicator__dot"></span>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. PHILOSOPHY SECTION (Minimalist editorial grid)
+       ========================================== -->
+  <section class="about section-spacing" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <!-- Text Column -->
+        <div class="about__copy" data-reveal="left">
+          <span class="section-subtitle">THE INITIATIVE</span>
+          <h2 class="section-title text-display" style="font-size: var(--text-4xl); font-weight: 300;">
+            Where stillness meets its echo
+          </h2>
+          <p class="about__text">
+            At KROH, our defined techniques is a reflection of eternal repetition. An exploration of shape, tone, and surface texture that strips away the noise to expose pure authenticity.
+          </p>
+          <p class="about__text" style="color: var(--gray-light);">
+            We operate in quiet defiance of transient beauty trends, crafting bespoke edits for the hair, skin, and body.
+          </p>
+        </div>
+
+        <!-- B&W Minimal Image Column -->
+        <div class="about__media" data-reveal="right" data-reveal-delay="200">
+          <div class="about__img-container">
+            <!-- Applying grayscale and contrast filter class to look exactly like the chair spotlight in the reference photo -->
+            <img src="assets/images/salon_interior_1780768766666.png" class="minimal-fine-art-img" alt="Bespoke Minimalist Studio Spotlight" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       5. PILLARS / RITUALS SECTION (Coutured Rituals)
+       ========================================== -->
+  <section class="services section-spacing" id="rituals">
+    <div class="container">
+      <div class="section-header align-center" style="margin-bottom: var(--space-2xl);" data-reveal="up">
+        <span class="section-subtitle">THE SYSTEM</span>
+        <h2 class="section-title text-display">Coutured Rituals</h2>
+        <p class="section-description" style="color: var(--gray);">ARTISANAL TOOLS AND METHODS</p>
+      </div>
+
+      <div class="services__grid" data-reveal="up" data-reveal-delay="200">
+        
+        <!-- Pillar 1 -->
+        <div class="ritual-card">
+          <div class="ritual-card__num">01 / RITUAL</div>
+          <div>
+            <h3 class="ritual-card__title">Artisanal Tools</h3>
+            <p class="ritual-card__desc">Bespoke implements chosen for precision and tactile response. An extension of the artist's hand.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="ritual-card">
+          <div class="ritual-card__num">02 / RITUAL</div>
+          <div>
+            <h3 class="ritual-card__title">Refined Presence</h3>
+            <p class="ritual-card__desc">Cultivating an aura of calm elegance. Sculpting hair and skin styles that harmonize with personal geography.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="ritual-card">
+          <div class="ritual-card__num">03 / RITUAL</div>
+          <div>
+            <h3 class="ritual-card__title">Transformative Luxury</h3>
+            <p class="ritual-card__desc">Sensory therapies using ultra-pure botanicals and custom mineral complexes designed to restore cell vitality.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="ritual-card">
+          <div class="ritual-card__num">04 / RITUAL</div>
+          <div>
+            <h3 class="ritual-card__title">Bespoke Mimicry</h3>
+            <p class="ritual-card__desc">Bridal makeovers and aesthetics that echo natural anatomy, reflecting light with delicate sophistication.</p>
+          </div>
+        </div>
+
+        <!-- Pillar 5 -->
+        <div class="ritual-card">
+          <div class="ritual-card__num">05 / RITUAL</div>
+          <div>
+            <h3 class="ritual-card__title">Unrivalled Systems</h3>
+            <p class="ritual-card__desc">Rigorous sanitisation, isolated styling slots, and absolute privacy. A sanctuary governed by perfect silence.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-2xl);" data-reveal="up">
+        <a href="#booking" class="btn btn--outline">READ THE DIRECTIVE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       6. GALLERY LOOKBOOK
+       ========================================== -->
+  <section class="gallery section-spacing" id="gallery">
+    <div class="container">
+      <div class="section-header align-center" style="margin-bottom: var(--space-xl);" data-reveal="up">
+        <span class="section-subtitle">PORTFOLIO</span>
+        <h2 class="section-title text-display">The Lookbook</h2>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="gallery__filters" data-reveal="up" data-reveal-delay="100">
+        <button class="gallery__filter-btn active" data-filter="all">ALL</button>
+        <button class="gallery__filter-btn" data-filter="hair">HAIR</button>
+        <button class="gallery__filter-btn" data-filter="skin">SKIN</button>
+        <button class="gallery__filter-btn" data-filter="bridal">BRIDAL</button>
+      </div>
+
+      <!-- Fine Art Lookbook Grid -->
+      <div class="gallery__grid" id="gallery-grid" data-reveal="up" data-reveal-delay="200">
+        
+        <div class="gallery__item" data-category="hair">
+          <img data-src="assets/images/hair_care_1780768942983.png" class="minimal-fine-art-img" alt="Precision Hair Design" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category" style="letter-spacing: var(--tracking-wider);">HAIR</span>
+          </div>
+        </div>
+
+        <div class="gallery__item" data-category="bridal">
+          <img data-src="assets/images/bridal_beauty_1780768782978.png" class="minimal-fine-art-img" alt="Editorial Bridal Couture" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category" style="letter-spacing: var(--tracking-wider);">BRIDAL</span>
+          </div>
+        </div>
+
+        <div class="gallery__item" data-category="skin">
+          <img data-src="assets/images/skin_care_1780768963849.png" class="minimal-fine-art-img" alt="Illuminating Skincare Treatment" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E">
+          <div class="gallery__item-overlay">
+            <span class="gallery__item-category" style="letter-spacing: var(--tracking-wider);">SKIN</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       7. PRICING MENU (Tariffs)
+       ========================================== -->
+  <section class="pricing-section section-spacing" id="pricing" style="background: var(--black);">
+    <div class="container">
+      <div class="section-header align-center" style="margin-bottom: var(--space-2xl);" data-reveal="up">
+        <span class="section-subtitle">THE MENU</span>
+        <h2 class="section-title text-display">Ritual Tariffs</h2>
+      </div>
+
+      <div class="pricing__grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl);" data-reveal="up" data-reveal-delay="200">
+        
+        <!-- Hair Menu -->
+        <div class="pricing-card" style="border: 1px solid rgba(255,255,255,0.03); padding: var(--space-lg); background: var(--darker);">
+          <h3 class="pricing-card__title" style="font-family: var(--font-accent); letter-spacing: var(--tracking-wider); text-transform: uppercase; font-size: var(--text-sm); color: var(--gold); border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 15px;">Hair Design</h3>
+          <ul class="pricing-card__list" style="margin-top: 15px; list-style: none;">
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>Bespoke Edit</span>
+              <span>₹1,800</span>
+            </li>
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>Global Balayage</span>
+              <span>₹8,500+</span>
+            </li>
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>Olaplex Therapy</span>
+              <span>₹3,500</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Skin Menu -->
+        <div class="pricing-card" style="border: 1px solid rgba(255,255,255,0.03); padding: var(--space-lg); background: var(--darker);">
+          <h3 class="pricing-card__title" style="font-family: var(--font-accent); letter-spacing: var(--tracking-wider); text-transform: uppercase; font-size: var(--text-sm); color: var(--gold); border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 15px;">Dermatological</h3>
+          <ul class="pricing-card__list" style="margin-top: 15px; list-style: none;">
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>HydraFacial MD</span>
+              <span>₹6,500</span>
+            </li>
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>Illuminating Peel</span>
+              <span>₹4,500</span>
+            </li>
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>Collagen Therapy</span>
+              <span>₹5,000</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Bridal Menu -->
+        <div class="pricing-card" style="border: 1px solid rgba(255,255,255,0.03); padding: var(--space-lg); background: var(--darker);">
+          <h3 class="pricing-card__title" style="font-family: var(--font-accent); letter-spacing: var(--tracking-wider); text-transform: uppercase; font-size: var(--text-sm); color: var(--gold); border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 15px;">Bridal & Glamour</h3>
+          <ul class="pricing-card__list" style="margin-top: 15px; list-style: none;">
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>Couture HD Makeup</span>
+              <span>₹25,000</span>
+            </li>
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>Airbrush Bridal</span>
+              <span>₹32,000</span>
+            </li>
+            <li style="display: flex; justify-content: space-between; font-size: var(--text-sm); padding-block: 8px; border-bottom: 1px dashed rgba(255,255,255,0.05);">
+              <span>Party Glam</span>
+              <span>₹8,000</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       8. BOOKING / RESERVATION
+       ========================================== -->
+  <section class="booking-section section-spacing" id="booking" style="background: var(--black);">
+    <div class="container">
+      <div class="booking__grid">
+        
+        <!-- Copy Column -->
+        <div class="booking__info" data-reveal="left">
+          <span class="section-subtitle">RESERVATIONS</span>
+          <h2 class="section-title text-display">Secure Your Session</h2>
+          <p>
+            Due to our high-concept dedicated slots, booking requests are required at least 24 hours in advance.
+          </p>
+          <p style="color: var(--gray);">
+            Every appointment receives the exclusive presence of our senior specialist. Zero waiting, complete privacy.
+          </p>
+        </div>
+
+        <!-- Form Column -->
+        <div class="booking__form-wrapper" data-reveal="right" data-reveal-delay="200">
+          <form id="booking-form" novalidate>
+            
+            <div class="form-group">
+              <input class="form-input" id="booking-name" name="name" type="text" required placeholder=" ">
+              <label class="form-label" for="booking-name">YOUR NAME</label>
+              <span class="form-error" id="error-name"></span>
+            </div>
+
+            <div class="form-group">
+              <input class="form-input" id="booking-phone" name="phone" type="tel" required placeholder=" ">
+              <label class="form-label" for="booking-phone">PHONE NUMBER</label>
+              <span class="form-error" id="error-phone"></span>
+            </div>
+
+            <div class="form-group">
+              <select class="form-input form-select" id="booking-service" name="service" required style="border: none; background: transparent; color: var(--ivory); font-family: var(--font-accent); outline: none;">
+                <option value="" disabled selected style="background: var(--black);">SELECT RITUAL</option>
+                <option style="background: var(--black);">Haircut & Styling</option>
+                <option style="background: var(--black);">Hair Spa</option>
+                <option style="background: var(--black);">Hair Coloring</option>
+                <option style="background: var(--black);">HydraFacial</option>
+                <option style="background: var(--black);">Party Makeup</option>
+                <option style="background: var(--black);">Bridal Makeup</option>
+              </select>
+              <span class="form-error" id="error-service"></span>
+            </div>
+
+            <div class="form-group">
+              <input class="form-input" id="booking-date" name="date" type="date" required placeholder=" " style="color-scheme: dark;">
+              <label class="form-label" for="booking-date">PREFERRED DATE</label>
+              <span class="form-error" id="error-date"></span>
+            </div>
+
+            <div class="form-group">
+              <input class="form-input" id="booking-time" name="time" type="time" required placeholder=" " style="color-scheme: dark;">
+              <label class="form-label" for="booking-time">PREFERRED TIME</label>
+              <span class="form-error" id="error-time"></span>
+            </div>
+
+            <div class="form-group form-group--full">
+              <textarea class="form-input form-textarea" id="booking-message" name="message" rows="3" placeholder=" "></textarea>
+              <label class="form-label" for="booking-message">CUSTOM DIRECTIVE / NOTES</label>
+            </div>
+
+            <div class="form-actions" style="margin-top: var(--space-lg);">
+              <button type="submit" class="btn btn--primary btn--lg" id="booking-submit" style="width: 100%;">SUBMIT QUERY TO CONCIERGE</button>
+            </div>
+          </form>
+
+          <div class="form-success" id="booking-success" style="display:none; text-align: center;">
+            <h3 class="form-success__title" style="color: var(--gold); margin-bottom: var(--space-sm);">Query Transmitted</h3>
+            <p class="form-success__message">Concierge is validating your slot. Look out for your WhatsApp notification.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       9. CONTACT SECTION
+       ========================================== -->
+  <section class="contact-section section-spacing" id="contact" style="background: var(--black);">
+    <div class="container">
+      <div class="section-header align-center" style="margin-bottom: var(--space-2xl);" data-reveal="up">
+        <span class="section-subtitle">THE RITUAL ROOMS</span>
+        <h2 class="section-title text-display">Visit KROH</h2>
+      </div>
+
+      <div class="contact__grid" data-reveal="up" data-reveal-delay="200">
+        <!-- Text details -->
+        <div class="contact__info" style="display: flex; flex-direction: column; gap: var(--space-lg);">
+          <div>
+            <h4 style="font-family: var(--font-accent); font-size: var(--text-sm); letter-spacing: var(--tracking-wider); text-transform: uppercase; color: var(--gold); margin-bottom: 8px;">THE RITUAL ROOM</h4>
+            <p style="color: var(--gray-light);">KROH House, Plot 42, Road 10, Jubilee Hills, Hyderabad — 500033</p>
+          </div>
+          <div>
+            <h4 style="font-family: var(--font-accent); font-size: var(--text-sm); letter-spacing: var(--tracking-wider); text-transform: uppercase; color: var(--gold); margin-bottom: 8px;">HOURS</h4>
+            <p style="color: var(--gray-light);">Daily: 09.00 AM — 09.00 PM BY PREVIOUS BOOKING ONLY</p>
+          </div>
+          <div>
+            <h4 style="font-family: var(--font-accent); font-size: var(--text-sm); letter-spacing: var(--tracking-wider); text-transform: uppercase; color: var(--gold); margin-bottom: 8px;">DIRECT SYSTEM</h4>
+            <p style="color: var(--gray-light);">Phone: <a href="tel:+919876543210" style="color: var(--ivory);">+91 98765 43210</a></p>
+            <p style="color: var(--gray-light);">Email: <a href="mailto:concierge@kroh.luxury" style="color: var(--ivory);">concierge@kroh.luxury</a></p>
+          </div>
+        </div>
+
+        <!-- Embedded Map -->
+        <div class="contact__map" style="border: 1px solid rgba(255, 255, 255, 0.05); filter: grayscale(1) contrast(1.2) invert(0.9) opacity(0.85);">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.789123847585!2d78.3995874!3d17.4285899!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb913508ebc48d%3A0xc47e30d7b2a65d70!2sJubilee%20Hills%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1780769000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="KROH Location Map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       10. FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <h2 class="footer__logo">KROH</h2>
+          <p class="footer__tagline">Where stillness meets its echo.</p>
+        </div>
+
+        <div class="footer__links">
+          <h4 class="footer__title">STUDIO</h4>
+          <ul>
+            <li><a href="#about">Philosophy</a></li>
+            <li><a href="#rituals">Rituals</a></li>
+            <li><a href="#gallery">Lookbook</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4 class="footer__title">DIRECT</h4>
+          <ul>
+            <li><a href="#booking">Bookings</a></li>
+            <li><a href="#contact">Concierge Room</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; <span id="current-year">2026</span> KROH. All Rights Reserved. Minimal Editorial Layout.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       11. SCRIPTS
+       ========================================== -->
+  <script src="js/particles.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/testimonials.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

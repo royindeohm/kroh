@@ -1,0 +1,130 @@
+/* ============================================================
+   KROH — Design Tokens
+   Premium Luxury Minimalistic Design System
+   ============================================================ */
+
+:root {
+  /* ===== Color Palette (Pure Dark Minimalistic) ===== */
+  --gold: #C9A96E;
+  --gold-light: #DFCDAA;
+  --gold-dark: #A6874E;
+  --gold-muted: #8E7343;
+  --gold-rgb: 201, 169, 110;
+
+  --black: #060504;
+  --darker: #0D0C0A;
+  --dark: #12110E;
+  --medium: #1E1D19;
+  --gray: #8E8A82;
+  --gray-light: #B8B3A9;
+  --gray-lighter: #EAE5DC;
+  
+  --ivory: #FDFBF7;
+  --white: #FFFFFF;
+
+  --success: #608066;
+  --error: #A64E4E;
+  --warning: #C9A96E;
+
+  /* ===== Typography ===== */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-display: 'Cormorant Garamond', 'Playfair Display', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-accent: 'Manrope', 'Inter', sans-serif;
+
+  /* Fluid type scale (Sophisticated Editorial Scale) */
+  --text-xs: clamp(0.65rem, 0.6rem + 0.2vw, 0.75rem);
+  --text-sm: clamp(0.75rem, 0.7rem + 0.25vw, 0.85rem);
+  --text-base: clamp(0.88rem, 0.8rem + 0.3vw, 0.95rem);
+  --text-lg: clamp(1.05rem, 0.95rem + 0.4vw, 1.18rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.4rem);
+  --text-2xl: clamp(1.6rem, 1.3rem + 1.2vw, 2.1rem);
+  --text-3xl: clamp(2rem, 1.6rem + 1.8vw, 3rem);
+  --text-4xl: clamp(2.6rem, 2rem + 2.8vw, 4.4rem);
+  --text-5xl: clamp(3.2rem, 2.4rem + 4.2vw, 6rem);
+  --text-hero: clamp(3.8rem, 2.8rem + 6.5vw, 7.8rem);
+
+  /* Weights */
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* Line-height */
+  --leading-none: 1;
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.75;
+  --leading-relaxed: 1.95;
+
+  /* Letter-spacing */
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.16em;
+  --tracking-widest: 0.3em;
+  --tracking-ultra: 0.45em;
+
+  /* ===== Spacing ===== */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3.5rem;
+  --space-2xl: 5rem;
+  --space-3xl: 7.5rem;
+  --space-4xl: 10rem;
+  --space-section: clamp(6rem, 4.5rem + 6vw, 11rem);
+
+  /* ===== Shadows (Soft atmospheric glow) ===== */
+  --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.7);
+  --shadow-lg: 0 16px 50px rgba(0, 0, 0, 0.9);
+  --shadow-gold: 0 4px 30px rgba(201, 169, 110, 0.15);
+
+  /* ===== Glassmorphism ===== */
+  --glass-bg: rgba(6, 5, 4, 0.4);
+  --glass-bg-hover: rgba(6, 5, 4, 0.6);
+  --glass-border: rgba(201, 169, 110, 0.08);
+  --glass-border-light: rgba(201, 169, 110, 0.15);
+  --glass-blur: blur(20px);
+
+  /* ===== Border Radius ===== */
+  --radius-xs: 0px; /* Minimalist raw sharp corners */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-full: 9999px;
+
+  /* ===== Transitions ===== */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-luxury: cubic-bezier(0.25, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.7, 0, 0.3, 1);
+
+  --duration-fast: 200ms;
+  --duration-normal: 450ms;
+  --duration-slow: 750ms;
+  --duration-slower: 1100ms;
+
+  /* ===== Z-Index Scale ===== */
+  --z-behind: -1;
+  --z-base: 1;
+  --z-above: 10;
+  --z-sticky: 200;
+  --z-nav: 500;
+  --z-modal: 900;
+  --z-loader: 1000;
+
+  /* ===== Layout ===== */
+  --container-sm: 680px;
+  --container-md: 880px;
+  --container-lg: 1100px;
+  --container-xl: 1300px;
+  --container-padding: clamp(1.5rem, 1rem + 3vw, 4rem);
+
+  /* ===== Navbar ===== */
+  --nav-height: 90px;
+}
